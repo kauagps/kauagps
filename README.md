@@ -189,5 +189,5 @@ Gosto de resolver problemas complexos unindo lógica, boas práticas de engenhar
       align="left" 
       alt="GitHub Stats" 
       height="200" 
-      src="https://github-stats-extended.vercel.app/api/wakatime?username=3b0f551c-9597-4e61-96ea-bfbd3770d523&theme=tokyonight&layout=compact&custom_title=Horas Programadas (Últimos 7 dias)?v=1"/>
+      src="https://github-stats-extended.vercel.app/api/wakatime?username=3b0f551c-9597-4e61-96ea-bfbd3770d523&theme=tokyonight&layout=compact&custom_title=Horas Programadas (Últimos 7 dias)&v=1"/>
 </p>
