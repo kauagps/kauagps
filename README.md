@@ -183,11 +183,14 @@ Gosto de resolver problemas complexos unindo lógica, boas práticas de engenhar
       align="left" 
       alt="GitHub Stats" 
       height="200" 
+      style="padding-right: 10px;" 
       src="https://github-stats-extended.vercel.app/api/top-langs/?username=kauagps&theme=tokyonight&layout=donut&custom_title=Tecnologias&langs_count=5" 
   />
 <img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-stats-extended.vercel.app/api/wakatime?username=3b0f551c-9597-4e61-96ea-bfbd3770d523&theme=tokyonight&layout=compact&custom_title=Horas Programadas (Últimos 7 dias)?timestamp="/>
+    align="center" 
+    alt="GitHub Stats" 
+    style="padding-right: 10px;" 
+    height="600"
+    src="https://github-stats-extended.vercel.app/api/wakatime?username=3b0f551c-9597-4e61-96ea-bfbd3770d523&theme=tokyonight&layout=compact&card_width=465" 
+  />
 </p>
